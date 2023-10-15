@@ -11,6 +11,7 @@ import net.minecraft.util.Identifier
 import net.sauceseeker.tutorialmod.TutorialMod
 
 object ModItems {
+
     val RUBY:Item = registerItem("ruby", Item(FabricItemSettings()))
 
     private fun addItemsToCreativeMenu(entries: FabricItemGroupEntries) {
