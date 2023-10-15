@@ -1,10 +1,6 @@
 package net.sauceseeker.tutorialmod.item
 
-import net.fabricmc.fabric.api.datagen.v1.provider.FabricDynamicRegistryProvider.Entries
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents
-import net.minecraft.command.argument.ItemPredicateArgumentType.ItemStackPredicateArgument
-import net.minecraft.item.ItemConvertible
 
 import net.minecraft.item.ItemGroup
 import net.minecraft.item.ItemStack
