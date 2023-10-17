@@ -10,6 +10,7 @@ import net.minecraft.registry.Registry
 import net.minecraft.text.Text
 import net.minecraft.util.Identifier
 import net.sauceseeker.tutorialmod.TutorialMod
+import net.sauceseeker.tutorialmod.block.Modblock
 
 object ModItemGroups {
     val RUBY_GROUP:ItemGroup = Registry.register(Registries.ITEM_GROUP, Identifier(TutorialMod.MOD_ID, "ruby"), FabricItemGroup.builder().displayName(
@@ -17,6 +18,7 @@ object ModItemGroups {
         run {
             entries.add(ModItems.RUBY)
             entries.add(Items.DIAMOND)
+            entries.add(Modblock.RUBY_BLOCK)
         }
     }.build())
 
