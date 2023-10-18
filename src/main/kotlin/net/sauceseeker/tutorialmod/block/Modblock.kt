@@ -17,6 +17,7 @@ import net.sauceseeker.tutorialmod.TutorialMod
 object Modblock {
     val RUBY_BLOCK:Block = registerBlock("ruby_block", Block(AbstractBlock.Settings.create().mapColor(MapColor.BRIGHT_RED).requiresTool().strength(5.0f, 6.0f).sounds(BlockSoundGroup.METAL).solidBlock(Blocks::never)))
 
+
     private fun registerBlock(name: String, block: Block):Block {
         registerBlockItem(name, block)
         return Blocks.register(Identifier(TutorialMod.MOD_ID, name), block)
