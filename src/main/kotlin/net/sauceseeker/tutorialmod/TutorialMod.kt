@@ -18,8 +18,6 @@ object TutorialMod : ModInitializer {
 	val MOD_ID:String = "tutorialmod"
     val logger = LoggerFactory.getLogger(MOD_ID)
 
-	val TEST: Block = Block(FabricBlockSettings.create().strength(5.0f, 6.0f))
-
 	override fun onInitialize() {
 		// This code runs as soon as Minecraft is in a mod-load-ready state.
 		// However, some things (like resources) may still be uninitialized.
@@ -28,8 +26,6 @@ object TutorialMod : ModInitializer {
 
 		ModItems.registerModItems()
 		Modblock.registerModBlocks()
-
-		Registry.register(Registries.BLOCK, Identifier(TutorialMod.MOD_ID, "TEST_BLOCK"), TEST)
-		Registry.register(Registries.ITEM, Identifier(TutorialMod.MOD_ID, "TEST_BLOCK"), BlockItem(TEST, FabricItemSettings()))
+//		Modblock.fuck()
 	}
 }
