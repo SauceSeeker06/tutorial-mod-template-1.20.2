@@ -17,8 +17,8 @@ object ModItemGroups {
         Text.translatable("itemgroup.ruby")).icon { -> ItemStack(ModItems.RUBY)}.entries { displayContext, entries ->
         run {
             entries.add(ModItems.RUBY)
-            entries.add(Items.DIAMOND)
             entries.add(Modblock.RUBY_BLOCK)
+            entries.add(Items.DIAMOND)
         }
     }.build())
 
